@@ -1,9 +1,10 @@
 {% comment %}
   Highwire Press tags, which Google Scholar reads, for the publication that belongs to this
-  project page. Publications name their project with `project: <name>`.
+  project page. Publications name their project with `project: <name>`. Papers in review
+  (`category: review`) are left out, because they are not published.
 {% endcomment %}
 {% if page.collection == "research" %}
-  {% assign citation_pubs = site.publications | where: "project", page.slug %}
+  {% assign citation_pubs = site.publications | where: "project", page.slug | where_exp: "p", "p.category != 'review'" %}
   {% for pub in citation_pubs %}
     <meta name="citation_title" content="{{ pub.title | escape_once }}">
     {% for author in pub.authors %}<meta name="citation_author" content="{{ author | escape_once }}">{% endfor %}

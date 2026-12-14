@@ -1,6 +1,6 @@
 # sreevatsankk.github.io
 
-Personal website of **Sreevatsank Kadaveru**, Ph.D. student at UC San Diego (WCSNG lab), building networks and systems for Physical AI.
+Personal website of **Sreevatsank Kadaveru**, Ph.D. candidate at UC San Diego (WCSNG lab), building networks and systems for Physical AI.
 
 Built with Jekyll on the [AcademicPages](https://github.com/academicpages/academicpages.github.io) template and deployed to GitHub Pages with GitHub Actions.
 

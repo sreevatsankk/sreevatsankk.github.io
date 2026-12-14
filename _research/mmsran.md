@@ -3,7 +3,7 @@ title: "mmsRAN: Multimodal Cellular Uplink for Physical AI"
 seo_title: "mmsRAN: Multimodal Cellular Uplink | Sreevatsank Kadaveru"
 description: "mmsRAN is a 5G uplink scheduler that delivers multimodal sensor flows for Physical AI with low latency and in lock-step. Work in progress at ACM MobiCom 2026."
 group: physical-ai
-order: 4
+order: 6
 period: "2025 – present"
 image: /images/research/mmsran.webp
 image_size: [1500, 595]

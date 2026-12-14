@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Sreevatsank Kadaveru"
 title_separator          : "|"
 name                     : &name "Sreevatsank Kadaveru"
-description              : "Sreevatsank Kadaveru is a UC San Diego Ph.D. student in AI and Physical AI, with significant systems-building experience and a wireless systems background."
+description              : "Sreevatsank Kadaveru is a UC San Diego Ph.D. candidate in AI and Physical AI, with significant systems-building experience and a wireless systems background."
 url                      : https://sreevatsankk.github.io # The base hostname & protocol for your site
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "sreevatsankk/sreevatsankk.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Sreevatsank Kadaveru"
   pronouns         : # example: "he/him"
-  bio              : "Ph.D. Student, ECE, UC San Diego"
+  bio              : "Ph.D. Candidate, ECE, UC San Diego"
   location         : "San Diego, California"
   employer         : "WCSNG Lab, UC San Diego"
   employer_url     : "https://wcsng.ucsd.edu/"
@@ -83,7 +83,10 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings.
 #                        Each entry in _publications/ sets `category` to one of these keys.
+#                        Papers in `review` get no Google Scholar tags and no ScholarlyArticle data.
 publication_category:
+  review:
+    title: 'In Review'
   conferences:
     title: 'Conference Papers'
   short:

@@ -21,11 +21,13 @@
     {% if pub.location %}<span>{{ pub.location }}</span>{% endif %}
   </div>
   {% unless include.compact %}
+  {% if pub.paperurl or pub.links or pub.bibtex %}
   <div class="link-row">
     {% if pub.paperurl %}<a class="btn-link" href="{{ pub.paperurl }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Paper</a>{% endif %}
     {% include link-buttons.html links=pub.links %}
     {% if pub.bibtex %}<button type="button" class="btn-link" data-bibtex-toggle aria-expanded="false" aria-controls="{{ bib_id }}"><i class="fa-solid fa-quote-right" aria-hidden="true"></i> BibTeX</button>{% endif %}
   </div>
+  {% endif %}
   {% if pub.bibtex %}
   <div class="bibtex" id="{{ bib_id }}" hidden>
     <button type="button" class="bibtex__copy" data-bibtex-copy>Copy</button>

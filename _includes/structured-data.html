@@ -1,7 +1,8 @@
 {% comment %}
   Schema.org data for search engines: who the site is about, and what each page is.
   A page sets `schema_type` (ProfilePage, CollectionPage; default WebPage). A page with
-  `schema_publications: true` lists all publications, and a project page lists its own.
+  `schema_publications: true` lists all published papers, and a project page lists its own.
+  Papers in review (`category: review`) are not listed.
 {% endcomment %}
 {% assign profile = site.data.profile %}
 {% assign ld_home = site.url | append: site.baseurl | append: "/" %}
@@ -60,7 +61,7 @@
       "award": {{ profile.awards | jsonify }},
       "identifier": { "@type": "PropertyValue", "propertyID": "ORCID", "value": {{ profile.orcid | jsonify }} },
       "sameAs": {{ site.social.links | jsonify }}
-    }{% if page.schema_publications %}{% assign ld_pubs = site.publications | sort: "date" | reverse %}{% elsif page.collection == "research" %}{% assign ld_pubs = site.publications | where: "project", page.slug %}{% else %}{% assign ld_pubs = nil %}{% endif %}{% for pub in ld_pubs %},
+    }{% if page.schema_publications %}{% assign ld_pubs = site.publications | where_exp: "p", "p.category != 'review'" | sort: "date" | reverse %}{% elsif page.collection == "research" %}{% assign ld_pubs = site.publications | where: "project", page.slug | where_exp: "p", "p.category != 'review'" %}{% else %}{% assign ld_pubs = nil %}{% endif %}{% for pub in ld_pubs %},
     {
       "@type": "ScholarlyArticle",
       "headline": {{ pub.title | jsonify }},

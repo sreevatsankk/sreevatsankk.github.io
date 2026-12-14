@@ -3,7 +3,7 @@ title: "P2SIF: Plug-n-Play Sensor Integration Framework"
 seo_title: "P2SIF: LLM Sensor Integration | Sreevatsank Kadaveru"
 description: "P2SIF integrates new sensor modalities such as LiDAR and radar into existing LLMs without modifying their weights, using specialist models and text reports."
 group: physical-ai
-order: 3
+order: 5
 image: /images/research/p2sif.webp
 image_size: [1100, 671]
 image_alt: "P2SIF architecture: specialist models for radar, camera, LiDAR, and GPS feed a knowledge-fusion stage and a generalist LLM"
